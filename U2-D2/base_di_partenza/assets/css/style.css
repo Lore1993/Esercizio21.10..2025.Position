@@ -29,6 +29,7 @@ header {
   padding: 2em 1.5em;
 }
 
+
 @media screen and (min-width: 800px) {
   header {
     padding: 1em;
@@ -44,6 +45,12 @@ header {
 @media screen and (min-width: 1200px) {
   header {
     text-align: left;
+  }
+  @media screen and (min-width:0px){
+header{
+
+}
+
   }
   header .brand,
   header nav,
@@ -385,4 +392,43 @@ footer a {
   .toTop {
     display: none;
   }
+}
+
+
+/* Linea decorativa sotto l'H1 principale */
+main h1 {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 2em;
+}
+
+main h1::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -12px;
+  transform: translateX(-50%) scaleY(0.6);
+  width: 100%;
+  height: 20px;
+  background-color: #a02571;
+  border-radius: 50% / 100%; /* crea la curva */
+  z-index: 1; /* opzionale: la mette dietro al testo */
+}
+
+#news {position:relative}
+#news h2 {
+  float: left;
+  display: inline-block;
+  position:absolute;
+left: 20px;
+top: -15%;}
+  #news p {
+  clear: left; 
+}
+.grandi {
+  float: right;         
+  font-size: 3.5rem;       
+  opacity: 0.4;          
+  display: inline-block; 
+
 }
